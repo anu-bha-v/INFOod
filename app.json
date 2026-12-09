@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "INFOod",
+    "slug": "infood",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.infood.india",
+      "infoPlist": {
+        "NSCameraUsageDescription": "INFOod uses your camera to scan food packets and ingredient labels."
+      }
+    },
+    "android": {
+      "package": "app.infood.india",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#16A34A"
+      },
+      "permissions": ["android.permission.CAMERA"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow INFOod to scan packaged food barcodes and labels."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Allow INFOod to photograph food packets and ingredient lists."
+        }
+      ]
+    ]
+  }
+}
